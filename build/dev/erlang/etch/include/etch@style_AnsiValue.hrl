@@ -1,0 +1,1 @@
+-record(ansi_value, {v :: integer()}).

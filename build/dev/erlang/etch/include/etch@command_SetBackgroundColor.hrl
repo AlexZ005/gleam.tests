@@ -1,0 +1,1 @@
+-record(set_background_color, {bg :: etch@style:color()}).

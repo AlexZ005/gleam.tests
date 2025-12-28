@@ -1,0 +1,1 @@
+-record(set_foreground_color, {fg :: etch@style:color()}).

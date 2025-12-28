@@ -1,0 +1,1 @@
+-record(set_style, {style :: etch@style:style()}).

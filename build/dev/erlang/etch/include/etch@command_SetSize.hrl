@@ -1,0 +1,1 @@
+-record(set_size, {columns :: integer(), rows :: integer()}).

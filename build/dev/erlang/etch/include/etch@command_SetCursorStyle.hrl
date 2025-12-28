@@ -1,0 +1,1 @@
+-record(set_cursor_style, {style :: etch@cursor:cursor_style()}).

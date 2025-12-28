@@ -1,0 +1,1 @@
+-record(set_attributes, {attrs :: list(etch@style:attribute())}).

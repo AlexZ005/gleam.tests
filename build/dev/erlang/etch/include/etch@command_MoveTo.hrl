@@ -1,0 +1,1 @@
+-record(move_to, {column :: integer(), row :: integer()}).

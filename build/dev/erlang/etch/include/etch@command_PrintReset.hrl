@@ -1,0 +1,1 @@
+-record(print_reset, {s :: binary()}).

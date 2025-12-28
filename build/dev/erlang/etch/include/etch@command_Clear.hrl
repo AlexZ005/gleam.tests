@@ -1,0 +1,1 @@
+-record(clear, {clear_type :: etch@terminal:clear_type()}).
